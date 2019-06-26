@@ -1,0 +1,3 @@
+The BigDeal project is a simple web system based, which allows users to interact each other and create advertisements to sell/buy or do whatever they want with their old stuff. The goal of this project is to show the source code. You definitely can **not** clone it into a working server for commercial purposes for two main reasons:
+1. **It is not safe:** there could be security issues that could be exploited by hackers, since it's a work in progress.
+2. **License:** I won't allow you to use this code for commercial purposes.

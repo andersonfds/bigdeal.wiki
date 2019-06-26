@@ -1,3 +1,6 @@
 The BigDeal project is a simple web system based, which allows users to interact each other and create advertisements to sell/buy or do whatever they want with their old stuff. The goal of this project is to show the source code. You definitely can **not** clone it into a working server for commercial purposes for two main reasons:
 1. **It is not safe:** there could be security issues that could be exploited by hackers, since it's a work in progress.
 2. **License:** I won't allow you to use this code for commercial purposes.
+
+## How It Works?
+This is a route-based system where the main file is the [routes.php](https://github.com/andersonfds/bigdeal/blob/master/routes.php) which basically finds the Controller's method and call it. For instance when the user calls the `/` route, it will find the class `AnuncioController` at the method `index()`, and call it only if it's authenticated with the required level, in this specific case the level required is 0, so anyone should be able to reach the `/` route.
